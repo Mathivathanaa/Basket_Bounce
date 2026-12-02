@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basket Bounce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ARCADE CHALLENGE</p>
+        <h1>🏀 Basket Bounce</h1>
+      </div>
+      <div class="stats">
+        <span>LEVEL <b id="levelLabel">1</b></span>
+        <span>SCORE <b id="scoreLabel">0</b></span>
+        <span>SHOTS <b id="shotsLabel">0</b></span>
+      </div>
+    </header>
+
+    <section class="game-wrap">
+      <canvas id="game" width="960" height="600" aria-label="Basket Bounce game"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <p class="eyebrow">READY, PLAYER?</p>
+          <h2 id="overlayTitle">Bounce it. Bank it. Score!</h2>
+          <p id="overlayText">Drag from the basketball to aim, then release to shoot. Use walls and obstacles to bounce the ball into the hoop.</p>
+          <button id="startBtn">Start Game</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <p><b>How to play:</b> Click/touch the ball, drag backward to aim, and release to shoot. More drag = more power.</p>
+      <div class="actions">
+        <button class="secondary" id="resetBtn">Restart Level</button>
+        <button class="secondary" id="nextBtn" disabled>Next Level →</button>
+      </div>
+    </footer>
+    <p class="hint" id="hint">Level 1: Use the wall and the block to find a clear rebound path.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
